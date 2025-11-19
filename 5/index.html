@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Formulaire Utilisateur</title>
+</head>
+<body>
+    <h2>Inscription utilisateur</h2>
+    <form action="traitement.php" method="POST">
+        Nom: <input type="text" name="nom"><br>
+        Prénom: <input type="text" name="prenom"><br>
+        Âge: <input type="number" name="age"><br>
+        Sexe: 
+        <select name="sexe">
+            <option value="Homme">Homme</option>
+            <option value="Femme">Femme</option>
+        </select><br>
+        Adresse: <input type="text" name="adresse"><br>
+        Ville: <input type="text" name="ville"><br>
+        Pays: <input type="text" name="pays"><br>
+        Email: <input type="email" name="email"><br>
+        Téléphone: <input type="text" name="telephone"><br>
+        Profession: <input type="text" name="profession"><br>
+        <input type="submit" value="Envoyer">
+    </form>
+</body>
+</html>
